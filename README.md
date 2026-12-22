@@ -9,7 +9,7 @@ Prepare the Agnostep Desktop installation
 
 ## What it does
 
-(...)
+
 
 > [!NOTE]
 > This is a work in progress and many changes could happen in the meanwhile.
